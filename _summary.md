@@ -64,10 +64,10 @@ The **massive performance gap** between RAM and Disk demonstrates the critical i
 
 | Aspect | RAM | Disk |
 |--------|-----|------|
-| **Speed** | ⭐⭐⭐⭐⭐ Fast (190 req/sec avg) | ⭐ Slow (17 req/sec avg) |
-| **Persistence** | ❌ Lost on restart | ✅ Survives restart |
-| **Scalability** | ✅ Benefits from parallelism (+129%) | ❌ Limited by I/O serialization |
-| **Thread Safety** | ✅ Correct (100% accuracy) | ✅ Correct (100% accuracy) |
+| **Speed** | Fast (190 req/sec avg) |  Slow (17 req/sec avg) |
+| **Persistence** | Lost on restart | Survives restart |
+| **Scalability** | Benefits from parallelism (+129%) | Limited by I/O serialization |
+| **Thread Safety** | Correct (100% accuracy) | Correct (100% accuracy) |
 | **Use Case** | High-frequency operations, caching | Persistent storage, audit logs |
 | **Complexity** | Simple (in-memory variable) | Moderate (file I/O + locking) |
 
