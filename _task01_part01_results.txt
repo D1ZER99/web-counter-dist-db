@@ -1,0 +1,44 @@
+Web Counter Application - Performance Test Results
+============================================================
+Part I: Counter in RAM
+============================================================
+
+Scenario 1:
+  Number of clients: 1
+  Requests per client: 10000
+  Total requests: 10000
+  Final count: 10000
+  Time elapsed: 95.61 seconds
+  Requests per second: 104.60
+
+Scenario 2:
+  Number of clients: 2
+  Requests per client: 10000
+  Total requests: 20000
+  Final count: 20000
+  Time elapsed: 83.59 seconds
+  Requests per second: 239.26
+
+Scenario 3:
+  Number of clients: 5
+  Requests per client: 10000
+  Total requests: 50000
+  Final count: 50000
+  Time elapsed: 223.45 seconds
+  Requests per second: 223.77
+
+Scenario 4:
+  Number of clients: 10
+  Requests per client: 10000
+  Total requests: 100000
+  Final count: 100000
+  Time elapsed: 520.14 seconds
+  Requests per second: 192.26
+
+------------------------------------------------------------
+Summary:
+------------------------------------------------------------
+Scenario 1: 104.60 requests/second
+Scenario 2: 239.26 requests/second
+Scenario 3: 223.77 requests/second
+Scenario 4: 192.26 requests/second

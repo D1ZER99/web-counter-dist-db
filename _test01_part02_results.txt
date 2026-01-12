@@ -1,0 +1,44 @@
+Web Counter Application - Performance Test Results
+============================================================
+Part II: Counter on DISK (Filesystem)
+============================================================
+
+Scenario 1:
+  Number of clients: 1
+  Requests per client: 10000
+  Total requests: 10000
+  Final count: 10000
+  Time elapsed: 529.88 seconds
+  Requests per second: 18.87
+
+Scenario 2:
+  Number of clients: 2
+  Requests per client: 10000
+  Total requests: 20000
+  Final count: 20000
+  Time elapsed: 1172.74 seconds
+  Requests per second: 17.05
+
+Scenario 3:
+  Number of clients: 5
+  Requests per client: 10000
+  Total requests: 50000
+  Final count: 50000
+  Time elapsed: 3096.82 seconds
+  Requests per second: 16.15
+
+Scenario 4:
+  Number of clients: 10
+  Requests per client: 10000
+  Total requests: 100000
+  Final count: 100000
+  Time elapsed: 6073.70 seconds
+  Requests per second: 16.46
+
+------------------------------------------------------------
+Summary:
+------------------------------------------------------------
+Scenario 1: 18.87 requests/second
+Scenario 2: 17.05 requests/second
+Scenario 3: 16.15 requests/second
+Scenario 4: 16.46 requests/second
