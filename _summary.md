@@ -16,10 +16,10 @@
 
 | Scenario | Expected Count | RAM Actual | Disk Actual | Status |
 |----------|---------------|------------|-------------|---------|
-| 1 | 10,000 | 10,000 | 10,000 | ✅ PASS |
-| 2 | 20,000 | 20,000 | 20,000 | ✅ PASS |
-| 3 | 50,000 | 50,000 | 50,000 | ✅ PASS |
-| 4 | 100,000 | 100,000 | 100,000 | ✅ PASS |
+| 1 | 10,000 | 10,000 | 10,000 | PASS |
+| 2 | 20,000 | 20,000 | 20,000 | PASS |
+| 3 | 50,000 | 50,000 | 50,000 | PASS |
+| 4 | 100,000 | 100,000 | 100,000 | PASS |
 
 **Result:** Both implementations are thread-safe with no lost updates.
 
@@ -38,17 +38,17 @@
 
 **RAM Performance (scales with parallelism):**
 - Scenario 1 (1 client): 104.60 req/sec
-- Scenario 2 (2 clients): 239.26 req/sec (**+129% improvement!**)
-- Scenario 3 (5 clients): 223.77 req/sec (maintains high throughput)
-- Scenario 4 (10 clients): 192.26 req/sec (slight degradation due to lock contention)
+- Scenario 2 (2 clients): 239.26 req/sec
+- Scenario 3 (5 clients): 223.77 req/sec
+- Scenario 4 (10 clients): 192.26 req/sec
 
 **RAM benefits significantly from parallel clients**, showing a 2.3x improvement from 1 to 2 clients, demonstrating effective multi-threading.
 
 **Disk Performance (limited by I/O):**
 - Scenario 1 (1 client): 18.87 req/sec
-- Scenario 2 (2 clients): 17.05 req/sec (-10%)
-- Scenario 3 (5 clients): 16.15 req/sec (-15%)
-- Scenario 4 (10 clients): 16.46 req/sec (-13%)
+- Scenario 2 (2 clients): 17.05 req/sec
+- Scenario 3 (5 clients): 16.15 req/sec
+- Scenario 4 (10 clients): 16.46 req/sec
 
 **Disk shows no benefit from parallelism** - throughput actually decreases slightly with more clients due to file I/O serialization and lock contention during disk writes.
 
